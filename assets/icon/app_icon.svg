@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background: deep navy with rounded corners -->
+  <rect width="1024" height="1024" rx="200" ry="200" fill="#1A2238"/>
+
+  <!-- Log line 1 (longest) -->
+  <rect x="180" y="340" width="520" height="64" rx="32" fill="#FFFFFF"/>
+
+  <!-- Log line 2 (medium) -->
+  <rect x="180" y="460" width="380" height="64" rx="32" fill="#FFFFFF"/>
+
+  <!-- Log line 3 (short) -->
+  <rect x="180" y="580" width="240" height="64" rx="32" fill="#FFFFFF"/>
+
+  <!-- Green cursor dot -->
+  <circle cx="484" cy="700" r="44" fill="#4CAF50"/>
+</svg>
